@@ -10,7 +10,7 @@
 |Genkai!? Onii-chan 2.5|[限界!?お兄ちゃん 2.5](http://www.dlsite.com/maniax/work/=/product_id/RJ087955.html)|LiveMaker3|Supported||
 |Genkai!? Onii-chan 2013|[限界!?お兄ちゃん 2013](http://www.dlsite.com/maniax/work/=/product_id/RJ121475.html)|LiveMaker3|Supported||
 |Giri Giri Sisters|[義理☆ギリ しすたぁ～ず](http://www.dlsite.com/maniax/work/=/product_id/RJ041043.html)||Supported||
-|Hapymaher|[ハピメア](http://www.purplesoftware.jp/products/hapymaher/index.html)|CMVS2|Supported|x86 and x64 versions are supported.|
+|Hapymaher|[ハピメア](http://www.purplesoftware.jp/products/hapymaher/index.html)|CMVS|Supported|x86 and x64 versions are supported.|
 |Imaimo|[いますぐお兄ちゃんに妹だっていいたい！](http://imaimo.com/)||Supported||
 |Imouto Choukyou Nikki|[妹調教日記～こんなツンデレが俺の妹なわけない!～](http://www.dlsite.com/maniax/work/=/product_id/RJ081727.html)||WIP|Development is paused for this program.|
 |Itazura Gakuen|[いたずら学園](https://www.itazura.biz/01_it-pro/pro05/index.html)||Supported||
