@@ -13,7 +13,7 @@
 |Hapymaher|[ハピメア](http://www.purplesoftware.jp/products/hapymaher/index.html)|Supported|x86 and x64 versions are supported.|
 |Imaimo|[いますぐお兄ちゃんに妹だっていいたい！](http://imaimo.com/)|Supported||
 |Imouto Choukyou Nikki|[妹調教日記～こんなツンデレが俺の妹なわけない!～](http://www.dlsite.com/maniax/work/=/product_id/RJ081727.html)|WIP|Development is paused for this program.|
-|itazuraS|[itazuraS]()|Supported||
+|Itazura Gakuen|[いたずら学園](https://www.itazura.biz/01_it-pro/pro05/index.html)|Supported||
 |Itazura Musume|[いたずらっ娘 ～うちの娘にかぎって～](https://www.itazura.biz/01_it-pro/pro04/index.html)|Supported||
 |Kanojo wa Tsunderu Fuukiiin|[彼女はツンデる風紀委員](http://www.dlsite.com/maniax/work/=/product_id/RJ049047.html)|Supported||
 |My girlfriend is the PRESIDENT|[幼なじみは大統領 My girlfriend is the PRESIDENT.](http://www.alcot.biz/product/osana/index.html)|Supported||
